@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Flatiron — Галерея артефактов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="topbar">
+    <h1>Галерея артефактов</h1>
+    <label for="filter-select">Фильтр по категории:</label>
+    <select id="filter-select">
+      <option value="all">Все</option>
+      <option value="ancient">Древние</option>
+      <option value="medieval">Средневековые</option>
+      <option value="modern">Современные</option>
+    </select>
+  </header>
+
+  <main class="gallery-container">
+    <div id="cards" class="cards"></div>
+
+    <form id="review-form" class="review-form">
+      <h3>Оставить отзыв</h3>
+      <input id="review-input" type="text" placeholder="Ваш отзыв..." />
+      <button type="submit">Отправить</button>
+    </form>
+  </main>
+
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="modal-close" class="modal-close">×</button>
+      <h2 id="modal-title"></h2>
+      <img id="modal-image" src="" alt="" />
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <button id="to-top" class="to-top hidden">Наверх</button>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
